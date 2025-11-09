@@ -1,5 +1,7 @@
 {
-  "id": 1,
-  "username": "Miguel",
-  "loggedIn": false
+  "user": {
+    "id": 1,
+    "name": "Tomas",
+    "email": "Tomas@gmail.com"
+  }
 }
